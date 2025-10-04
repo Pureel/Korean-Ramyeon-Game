@@ -1,0 +1,372 @@
+html{
+    font-size: 20px;
+}
+html *{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    margin: 0 5%;
+    padding-top: 35vh;
+}
+
+#startpage{
+    background-image: url(https://i.ibb.co/JwF2g4Xv/Untitled441-20251001093953.png);
+    background-size: cover;
+    background-position: center;
+    width: 100vw;
+    height: 100vh;
+    top: 0;
+    left: 0;
+    position: absolute;
+}
+#startpage.dishow{
+    opacity: 0;
+    pointer-events: none;
+}
+h1{
+    text-align:center;
+    margin: 40vh 0 0 0;
+}
+button{ 
+    margin: 8px auto;
+    margin-top: 12px;
+    font-size: 1rem;
+    border: 1px solid;
+    border-radius: 0.4rem;
+    padding: 0.1rem 0.5rem;
+    transition: 0.3s ease;
+    background-color: #FFB55B;
+}
+button:hover{
+    transform: scale(1.1);
+}
+#startpagebtn{
+    display: block;
+    margin-top: 2.5rem;
+}
+#startpagebtn:hover{
+    transform: scale(1.2);
+}
+
+
+#kitchenpage{
+    opacity: 0;
+    background-image: url(https://i.ibb.co/GQ3mPBZS/Untitled443-20250930204212.png);
+    background-size: cover;
+    background-position: center;
+    pointer-events: none;
+    width: 100%;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+}
+#kitchenpage.show{
+    opacity: 1;
+    pointer-events: auto;
+}
+#kitchenbubble{
+    position: absolute;
+    width: 60%;
+    height: 50vh;
+    top: 40vh;
+    right: 3vw;
+    padding: 2vw;
+    background-color: bisque;
+    border-radius: 2vw ;
+}
+#kitchenbubble.show{
+    transform-origin: 100% 100%;
+    animation-name: textbubblepop;
+    animation-duration: 0.5s;
+}
+@keyframes textbubblepop{
+    0% {
+        transform: scale(0.2);
+    }
+    15%{
+        transfrom: scale(0.2);
+    }
+    80% {
+        transform: scale(1.1)
+    }
+    100%{
+        transform: scale(1);
+    }
+}
+#kitchenbtnscon{
+    display: flex;
+    align-items: left;
+    margin-top: 1rem;
+}
+#kbtn-1.donshow, #kbtn-2.donshow{
+    display: none;
+}
+
+
+#pickmushpage{
+    opacity: 0;
+    pointer-events: none;
+    background-image: url(https://i.ibb.co/svDSjrLZ/Untitled443-20251001094615.png);
+    background-size: cover;
+    background-position: center;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+#pickmushpage.show{
+    opacity: 1;
+    pointer-events: auto;
+}
+#ingarray{
+    width: 100%;
+    height: 2.5rem;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    background-color: #FFD9AC;
+    box-shadow: 0 +3px #FFC18C;
+}
+#ingwfloat{
+    display: block;
+    width: 50%;
+    height: 60%;
+    margin: 0 auto;
+    margin-top: 5%;
+    padding-left: 2rem;
+}
+#ingimg{
+    width: 60%;
+    height: 100%;
+    object-fit: cover;
+}
+#floatitem{
+    opacity: 0;
+    display: inline;
+    position: relative;
+    bottom: 55%;
+    left: 5%;
+    font-size: 1.2rem;
+}
+#floatitem.show {
+    animation-name: float;
+    animation-duration: 0.5s;
+    animation-iteration-count: 1; 
+}
+@keyframes float{
+    0%{
+        transform: translate(0);
+    }
+    99%{
+        opacity: 1;
+        bottom: 80%;
+    }
+}
+#aingo{
+    display: flex;
+    justify-content: center;
+}
+#pick, #continue{ 
+    display: inline-block;
+    width: 20%;
+    height: 2rem;
+    margin: 0 auto;
+    margin-top: 4%;
+}
+
+#congingpage{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    opacity: 0;
+    pointer-events: none;
+}
+#congingpage.show{
+    opacity: 1;
+    pointer-events: auto;
+}
+#conging{
+    position: relative;
+    background-color: blanchedalmond;
+    width: 60%;
+    height: 80%;
+    text-align: center;
+    margin: auto;
+    margin-top: 4.5%;
+    border-radius: 2rem;
+    padding: 2rem; 
+}
+#nextingbtn{
+    width: 35%;
+    height: 1.8rem;
+    margin-top: 2rem;
+}
+
+#cookingpage{
+    opacity: 0;
+    pointer-events: none;
+    position: absolute;
+    width: 100vw;
+    height: 100vh;
+    top: 0;
+    left: 0;
+}
+#cookingpage.show{
+    opacity: 1;
+    pointer-events: auto;
+}
+#loadingani{
+    display: block;
+    position: relative;
+    top: 37.5%;
+    width: 35%;
+    height: 25%;
+    margin: 0 auto;
+    background-color: #FFD797;
+    border: 3px solid #FA8862;
+    border-radius: 1rem;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+#loab{
+    border-radius: 1rem;
+    opacity: 0;
+    width: 19%;
+    height: 93%;
+    background-color: #FA8862;
+    
+}
+.one.show{
+    animation: LOADUP 2.4s forwards;
+    animation-delay: 0s;
+}
+.two.show{
+    animation: LOADUP 2.4s forwards;
+    animation-delay: 2.4s;
+}
+.three.show{
+    animation: LOADUP 2.4s forwards;
+    animation-delay: 4.8s;
+}
+.four.show{
+    animation: LOADUP 2.4s forwards;
+    animation-delay: 7.2s;
+}
+.five.show{
+    animation: LOADUP 2.4s forwards;
+    animation-delay: 9.6s;
+}
+@keyframes LOADUP {
+    0%{ 
+        opacity: 0;
+    }
+    100%{
+        opacity:1;
+    }
+}
+#changingtext{
+    display: block;
+    width: 30%;
+    position: absolute;
+    top: 65%;
+    left: 35%;
+}
+
+#noodspage{
+    position: absolute;
+    width: 100vw;
+    height: 100vh;
+    top: 0;
+    left: 0;
+    opacity: 0;
+    background-color: antiquewhite;
+    pointer-events: none;
+    overflow: hidden;
+}
+#noodspage.show{
+    opacity: 1;
+    pointer-events: auto;
+}
+#noodspage h2{
+    text-align: center;
+    margin-top: 1rem;
+}
+#image{
+    width: 45%;
+    height: 65%;
+    margin: 0 auto;
+    margin-top: 4.0rem;
+    animation-name: FLEX;
+    animation-iteration-count: infinite;
+    animation-duration: 4s;
+}
+#dancimg{
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    margin: 0 auto;
+}
+@keyframes FLEX {
+    0%{
+        transform: scale(1);
+    }
+    30%{
+        transform: scale(1.25);
+    } 
+    50%{
+        transform: scale(1.25) rotate(-15deg);
+    }
+    80%{
+        transform: scale(1.15) rotate(15deg);
+    }
+    100%{
+        transfrom: scale(0); 
+    }
+}
+#playbtn{
+    position: relative;
+    left: 1rem;
+    bottom: 15%;
+}
+
+@media (max-width: 760px) {
+    html{
+      font-size: 18px;
+    }
+    body{
+      padding-top: 32vh;
+      overflow: hidden;
+  } 
+  #startpage h1{
+    margin-top: 33vh;
+  } 
+  #kitchenbubble{
+    width: 75%;
+    padding-top: 1rem;
+  }
+  #ingimg{
+    width: 100%;
+    object-fit: contain;
+  }
+  #floatitem{
+    left: 95%;
+  }
+  #nextingbtn{
+    width: 45%;
+    height: max-content;
+  }
+  #loadingani{
+    width: 50%;
+    height: 20%;
+  }
+  #image{
+    margin-top: 2.2rem;
+  }
+}
